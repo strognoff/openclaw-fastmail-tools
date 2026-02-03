@@ -1,0 +1,8 @@
+# credentials / local state
+credentials.json
+*.secret*
+.env
+
+# OS/editor
+.DS_Store
+*.swp
